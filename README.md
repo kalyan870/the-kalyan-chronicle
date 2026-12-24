@@ -9,6 +9,12 @@ An interactive engineering broadsheet for Saragadam Kalyan: project profiles, ar
 
 **[Read the live Chronicle →](https://kalyan-chronicle.vercel.app/)**
 
+## Live preview
+
+![Live screenshot of The Kalyan Chronicle](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan-chronicle.vercel.app)
+
 ## Live edition
 
 - **GitHub Pages (verified):** [kalyan870.github.io/the-kalyan-chronicle](https://kalyan870.github.io/the-kalyan-chronicle/)
