@@ -446,17 +446,16 @@ export const FEATURED_PROJECTS: ProjectDispatch[] = [
     liveUrl: 'https://kalyanhub.netlify.app/',
   },
   {
-    id: 'promptdock',
-    title: 'PromptDock & AdSpy AI',
-    kicker: 'Full-Stack Generative AI Workbenches',
+    id: 'adspy-ai',
+    title: 'AdSpy AI',
+    kicker: 'Short-Video Ad Analysis Prototype',
     highlighted: false,
     summary:
-      'Structured prompt engineering registry (PromptDock) paired with AdSpy AI (Next.js + Expo creative hook scoring and script analysis prototype).',
+      'Next.js web app and Expo companion that use a public social-video URL as text context for a structured ad-analysis response. The current prototype does not fetch or inspect video frames or audio.',
     architectureNote:
-      'Demonstrates rapid multi-platform delivery spanning Next.js web and mobile companions.',
-    stack: ['Next.js', 'TypeScript', 'Expo', 'Generative AI', 'Vercel'],
-    repoUrl: 'https://github.com/kalyan870/promptdock',
-    liveUrl: 'https://promptdock-eight.vercel.app',
+      'The repository documents the web, model-routing, payment, and mobile flows. Model-backed features require server credentials; demo outputs are illustrative.',
+    stack: ['Next.js', 'TypeScript', 'Expo', 'Groq / OpenAI'],
+    repoUrl: 'https://github.com/kalyan870/AdSpyAI',
   },
   {
     id: 'face-recognition-pca',
