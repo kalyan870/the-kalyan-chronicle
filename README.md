@@ -1,5 +1,13 @@
 # The Kalyan Chronicle
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://kalyan-chronicle.vercel.app)
+
+🌐 **Live App:** [https://kalyan-chronicle.vercel.app](https://kalyan-chronicle.vercel.app)
+
+<!-- live-demo:end -->
+
+
 An interactive engineering broadsheet for Saragadam Kalyan: project profiles, architecture and tools, a GitHub/Substack digest, grounded RAG, package analysis, and a developer workbench.
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-222?logo=github)](https://kalyan870.github.io/the-kalyan-chronicle/)
